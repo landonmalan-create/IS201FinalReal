@@ -1,0 +1,49 @@
+/* Name: Landon Malan - Section: 001 - IS 201 */
+.navy-bg {
+    background-color: #002e5d;
+}
+
+.navy-text {
+    color: #002e5d;
+}
+
+.link-primary {
+    color: #002e5d;
+}
+
+.link-primary:hover,
+.link-primary:focus {
+    color: #001a36;
+}
+
+a {
+    color: #002e5d;
+}
+
+a:hover {
+    color: #001a36;
+}
+
+.btn-primary {
+    background-color: #002e5d;
+    border-color: #002e5d;
+}
+
+.btn-primary:hover {
+    background-color: #001a36;
+    border-color: #001a36;
+}
+
+.btn-outline-primary {
+    color: #002e5d;
+    border-color: #002e5d;
+}
+
+.btn-outline-primary:hover {
+    background-color: #002e5d;
+    color: #ffffff;
+}
+
+.social-icons .social-icon:hover {
+    background-color: #002e5d;
+}
